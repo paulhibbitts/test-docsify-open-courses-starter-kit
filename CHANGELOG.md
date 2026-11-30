@@ -1,12 +1,18 @@
 # Changelog
 
-## [v1.0.2](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.0.2)
-### XX/XX/2026
+## [v1.1.1](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.1.1)
+### 11/30/2026
+
+**Improved:**
+* Embedly cards follow the site's light or dark setting (Light, Auto or Dark), instead of always showing light
+
+## [v1.1.0](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.1.0)
+### 11/29/2026
 
 **New:**
 * Card list in rows: `card-list-rows` shows one card per row, for cards without images, such as a guide's sections
 * Portrait guide cover: `guide-cover-portrait`, added to `guide-cover`, shows a book cover whole at its own shape
-* Keep My Place: a Continue where you left off bar on each course's home page, right above What's Happening This Week, to the Sidebar page last read (its label can be changed with `keepMyPlace.label`)
+* Keep My Place: a Continue reading bar on the home page (on each course's or guide's home page in sites with several), to the Sidebar page last read
 * Sticky Previous/Next: add `class="sticky-pagination"` to `<html>` to keep Previous/Next in a bar at the bottom of the screen on phones (off by default)
 
 **Improved:**
@@ -21,10 +27,9 @@
 * Updated ReadMe with a note to keep each course's "What's Happening This Week" current, as Docsify doesn't update it by date
 * Each page has its own Browser tab title, such as "Week 1 | CPT-363" or "Module 2 | CPT363-1"
 * The ← → keys go to the previous and next page
-* Updated ReadMe with where the Continue where you left off link goes, and what search engines can index
 * Badges have WCAG AA contrast: the default background is a little darker
 * Previous/Next no longer briefly shows the new page partway down before it scrolls to the top
-* Embedly cards follow the site's light or dark setting (Light, Auto or Dark), instead of always showing light
+* Updated ReadMe with how to use simple text cards for the Courses page
 
 **Bugfix:**
 * Cards in a list are the same height in each row, even when one has fewer parts (such as no subtitle)
