@@ -12,9 +12,10 @@ Docsify sites draw their pages in the browser, with page addresses after a `#`, 
 
 📸 Docsify Open Courses Screenshot
 ---
-<a href="screenshots/screenshot.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-dark.webp"><img alt="Courses page with a card for each of the three example courses" src="screenshots/screenshot.webp"></picture></a>
+<a href="screenshots/screenshot.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-dark.webp"><img alt="Courses page with a card for each of the three example courses" src="screenshots/screenshot.webp" width="49%"></picture></a> <a href="screenshots/screenshot-2.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-2-dark.webp"><img alt="CPT363-1 course home with a banner image, What's Happening This Week and the course's modules in the sidebar" src="screenshots/screenshot-2.webp" width="49%"></picture></a><br>
+<a href="screenshots/screenshot-3.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-3-dark.webp"><img alt="CPT363-3 Schedule, organised by weekly units" src="screenshots/screenshot-3.webp" width="49%"></picture></a> <a href="screenshots/screenshot-4.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-4-dark.webp"><img alt="CPT363-3 Topics page with an A–Z index" src="screenshots/screenshot-4.webp" width="49%"></picture></a>
 
-_Docsify Open Courses Starter Kit – the Courses page, with a card for each course. Explore a demo at [hibbitts-design.github.io/demo-docsify-open-courses-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-courses-starter-kit/#/)_
+_Docsify Open Courses Starter Kit – the Courses page and a course home (top), and a course's Schedule and Topics pages (bottom). Explore a demo at [hibbitts-design.github.io/demo-docsify-open-courses-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-courses-starter-kit/#/)_
 
 📚 The Courses Page and Each Course
 ---
