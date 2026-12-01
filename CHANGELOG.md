@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v1.2.1](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.1)
-### XX/XX/2026
+### 12/01/2026
 
 **Bugfix:**
 * Headings that are links, such as card titles, no longer have an empty link in front of them for keyboard and screen reader users
