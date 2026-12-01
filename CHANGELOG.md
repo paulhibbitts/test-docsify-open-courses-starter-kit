@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.1.2](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.1.2)
+### XX/XX/2026
+
+**Improved:**
+* README: four screenshots of the kit in light and dark, in a new screenshots folder
+
 ## [v1.1.1](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.1.1)
 ### 11/30/2026
 
