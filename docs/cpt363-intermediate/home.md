@@ -5,7 +5,7 @@
 > [!IMPORTANT]
 > The Project User Research Report assignment due date extended to **Jul 17th**. See the [Schedule](cpt363-intermediate/schedule.md) for that week's details.
 
-<blockquote class="announcement">
+<blockquote class="announcement announcement-card">
 
 ## What’s Happening This Week
 
@@ -18,7 +18,7 @@
 ### Required Reading
 * [The Skeptic’s Guide To Low-Fidelity Prototyping](https://www.smashingmagazine.com/2014/10/the-skeptics-guide-to-low-fidelity-prototyping/)
 
-[Required Reading Quiz due June 4th](https://canvas.sfu.ca/courses/55288/quizzes/123648 ':class=button')
+[Required Reading Quiz due June 4th](https://canvas.sfu.ca/courses/55288/quizzes/123648 ':class=button-rounded')
 
 </blockquote>
 
