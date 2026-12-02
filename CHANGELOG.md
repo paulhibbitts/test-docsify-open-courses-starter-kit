@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.2.2](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.2)
+### 12/02/2026
+
+**Bugfix:**
+* The Edit this Page link works for Codeberg repositories too
+
 ## [v1.2.1](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.1)
 ### 12/01/2026
 
