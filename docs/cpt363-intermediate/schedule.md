@@ -27,7 +27,7 @@
 ## [:far fa-calendar fa-fw:Week 5 (Jun 6 - 12)](cpt363-intermediate/module-05.md)
 **How to plan, conduct, and summarize usability tests?**  
 :fas fa-desktop fa-fw:[Usability Testing](https://www.google.ca/slides/about/)   
-:fas fa-book fa-fw:[A Guide to the Art of Guerrilla UX Testing](https://usabilitygeek.com/guerrilla-usability-testing-how-to/)  
+:fas fa-book fa-fw:[7 Tips for Effective Guerilla-Usability Testing](https://uxdesign.cc/7-tips-for-effective-guerilla-usability-testing-d2b03fffdc8e)  
 :fas fa-users fa-fw:In-class office hours (tentative)
 
 ## :far fa-calendar fa-fw:Week 6 (Jun 13 - 19)

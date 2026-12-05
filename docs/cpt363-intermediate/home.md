@@ -28,7 +28,7 @@
 
 ### Module 5 Required Reading
 
-<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://usabilitygeek.com/guerrilla-usability-testing-how-to/">https://usabilitygeek.com/guerrilla-usability-testing-how-to/</a>
+<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://uxdesign.cc/7-tips-for-effective-guerilla-usability-testing-d2b03fffdc8e">7 Tips for Effective Guerilla-Usability Testing</a>
 
 ### Module 5 Slides to be Discussed
 :fas fa-desktop fa-fw:[Usability Testing](https://www.google.ca/slides/about/)
