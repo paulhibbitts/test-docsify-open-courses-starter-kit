@@ -24,7 +24,7 @@
 ### Supplemental Materials  
 [Elements of User Experience by Jesse James Garrett](https://qofr.files.wordpress.com/2016/11/q-of-r-presentation-11.pdf)  
 
-[Elements of User Experience by Jesse James Garrett](https://qofr.files.wordpress.com/2016/11/q-of-r-presentation-11.pdf)
+<div class="video-container-16by9"><iframe src="https://qofr.files.wordpress.com/2016/11/q-of-r-presentation-11.pdf" title="Elements of User Experience by Jesse James Garrett" frameborder="0"></iframe></div>
 
 ### Handouts
 [Course Overview](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Course%20Overview)  
