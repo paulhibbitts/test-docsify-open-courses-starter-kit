@@ -7,6 +7,7 @@
 * Preview cards have a title for screen readers
 * Links inside callouts are a little darker in light mode, so they meet WCAG AA contrast
 * The Canvas examples point to the current course
+* Week 5's reading is the 7 Tips guerilla usability testing article
 
 ## [v1.2.3](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.3)
 ### 12/02/2026
