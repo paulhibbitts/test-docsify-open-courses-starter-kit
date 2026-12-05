@@ -8,7 +8,7 @@
 - [Week 5 (Jun 6 - 12)](cpt363-advanced/week-05.md)
 - **Canvas LMS**
   - [![Calendar Icon](https://api.iconify.design/fa/calendar.svg?height=16&color=%23808080)Calendar](https://canvas.sfu.ca/calendar)
-  - [![Assignments Icon](https://api.iconify.design/fa/pencil.svg?height=16&color=%23808080)Assignments](https://canvas.sfu.ca/courses/55288/assignments)
-  - [![Quizzes Icon](https://api.iconify.design/fa/check-circle.svg?height=16&color=%23808080)Quizzes](https://canvas.sfu.ca/courses/55288/quizzes)
-  - [![Class Discussions Icon](https://api.iconify.design/fa/comments-o.svg?height=16&color=%23808080)Class Discussions](https://canvas.sfu.ca/courses/55288/discussion_topics)
-  - [![Syllabus Icon](https://api.iconify.design/fa/list-ul.svg?height=16&color=%23808080)Syllabus](https://canvas.sfu.ca/courses/55288/syllabus)
+  - [![Assignments Icon](https://api.iconify.design/fa/pencil.svg?height=16&color=%23808080)Assignments](https://canvas.sfu.ca/courses/3703/assignments)
+  - [![Quizzes Icon](https://api.iconify.design/fa/check-circle.svg?height=16&color=%23808080)Quizzes](https://canvas.sfu.ca/courses/3703/quizzes)
+  - [![Class Discussions Icon](https://api.iconify.design/fa/comments-o.svg?height=16&color=%23808080)Class Discussions](https://canvas.sfu.ca/courses/3703/discussion_topics)
+  - [![Syllabus Icon](https://api.iconify.design/fa/list-ul.svg?height=16&color=%23808080)Syllabus](https://canvas.sfu.ca/courses/3703/assignments/syllabus)

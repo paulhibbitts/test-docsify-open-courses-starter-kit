@@ -7,7 +7,7 @@
 ## **How to conduct a usability inspection?**
 
 ### Summaries and Questions  
-[Jun 13th Class One-minute Summaries](https://canvas.sfu.ca/courses/55288/assignments)
+[Jun 13th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides  
 [Placeholder Slides](https://docs.google.com/presentation/d/e/2PACX-1vSPiOUzmRG4EB6ng8KQgOwZEbVuN2u1d5tGVTiAyzlVuO_o4Zjyli3oAf_U_CqXml_6GMUBR9nUyEYb/pub?start=false&loop=false&delayms=3000)
@@ -20,8 +20,8 @@
 <div class="video-container-16by9"><iframe src="https://www.youtube.com/embed/videoseries?list=PLVtu1bDQijari7LfHOoSTdcpbWIkwZWIA" title="Embedded content" frameborder="0" allowfullscreen="true"></iframe></div>
 
 ### Assignments
-[Usability Inspection](https://canvas.sfu.ca/courses/55288/assignments)   
-[Usability Inspection Report Template](https://canvas.sfu.ca/courses/55288/files)
+[Usability Inspection](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Usability%20Inspection%20Assignment)   
+[Usability Inspection Report Template](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Usability%20Inspection%20Report%20Template)
 
 ### Required Reading  
 

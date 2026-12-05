@@ -9,13 +9,13 @@
 **[Week 4 – How to explore and communicate possible design solutions?](cpt363-advanced/week-04.md)**
 
 ### Important Reminders
-* [Journey Map](https://canvas.sfu.ca/courses/55288/assignments) assignment <span class='badge'>Tue Jun 12 11:59pm PT</span>
-* [Course Reflection Log](https://canvas.sfu.ca/courses/55288/assignments) assignment <span class='badge'>Fri Aug 3rd 11:59pm PT</span>
+* [Journey Map](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Journey%20Map%20Assignment) assignment <span class='badge'>Tue Jun 12 11:59pm PT</span>
+* [Course Reflection Log](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Course%20Reflection%20Log%20Assignment) assignment <span class='badge'>Fri Aug 3rd 11:59pm PT</span>
 
 ### Required Reading
 * [The Skeptic’s Guide To Low-Fidelity Prototyping](https://www.smashingmagazine.com/2014/10/the-skeptics-guide-to-low-fidelity-prototyping/)
 
-[Required Reading Quiz due June 4th](https://canvas.sfu.ca/courses/55288/quizzes/123648 ':class=button-rounded')
+[Required Reading Quiz due June 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button-rounded')
 
 </blockquote>
 

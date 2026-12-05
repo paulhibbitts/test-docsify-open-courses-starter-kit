@@ -5,4 +5,4 @@
 <small>Photo: [Claudia Guajardo-Yeo, Flickr.com](https://www.flickr.com/photos/athenacgy/35899263465/)</small>
 
 ## Summaries and Questions  
-[Aug 1st Class One-minute Summaries](https://canvas.sfu.ca/courses/55288/assignments)
+[Aug 1st Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)

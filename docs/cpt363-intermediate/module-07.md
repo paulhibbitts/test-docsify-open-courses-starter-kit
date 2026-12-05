@@ -7,7 +7,7 @@
 ## How to design for mobile and multi-device usage? <!-- {docsify-ignore} -->
 
 ## Summaries and Questions  
-[Jun 20th Class One-minute Summaries](https://canvas.sfu.ca/courses/38847/assignments/292817)
+[Jun 20th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ## Presented Slides  
 [Placeholder Slides](https://docs.google.com/presentation/d/e/2PACX-1vSPiOUzmRG4EB6ng8KQgOwZEbVuN2u1d5tGVTiAyzlVuO_o4Zjyli3oAf_U_CqXml_6GMUBR9nUyEYb/pub?start=false&loop=false&delayms=3000)
@@ -15,7 +15,7 @@
 <div class="video-container-16by9"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSPiOUzmRG4EB6ng8KQgOwZEbVuN2u1d5tGVTiAyzlVuO_o4Zjyli3oAf_U_CqXml_6GMUBR9nUyEYb/embed?start=false&amp;loop=false&amp;delayms=3000" title="Slides" frameborder="0" allowfullscreen="true"></iframe></div>
 
 ## Handouts
-[One-Page Touch Interaction Design Checklist](https://canvas.sfu.ca/courses/55288/files)  
+[One-Page Touch Interaction Design Checklist](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Touch%20Interaction%20Checklist)  
 [Responsive Web Design Sketch Sheets](http://jeremypalford.com/wp-content/uploads/2013/07/JPA-Responsive-Web-Design-Sketch-Sheets.zip)  
 
 ## Required Reading  

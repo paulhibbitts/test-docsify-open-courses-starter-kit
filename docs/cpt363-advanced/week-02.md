@@ -7,7 +7,7 @@
 ## **What does a holistic user experience design process look like?**
 
 ### Summaries and Questions  
-[May 16th Class One-minute Summaries](https://canvas.sfu.ca/courses/55288/assignments)
+[May 16th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides  
 [Placeholder Slides](https://docs.google.com/presentation/d/e/2PACX-1vSPiOUzmRG4EB6ng8KQgOwZEbVuN2u1d5tGVTiAyzlVuO_o4Zjyli3oAf_U_CqXml_6GMUBR9nUyEYb/pub?start=false&loop=false&delayms=3000)
@@ -18,14 +18,14 @@
 ![CPT-363 UX Design Process/Toolkit Diagram](images/ux-design-process-v4.png)
 
 ### Handouts
-[Product Reaction Cards](https://canvas.sfu.ca/courses/55288/files)  
+[Product Reaction Cards](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Product%20Reaction%20Cards)  
 
 ### Quick Quiz
 
 <iframe src="https://h5p.org/h5p/embed/214115" title="Interactive content" width="100%" height="400" frameborder="0" allowfullscreen="allowfullscreen"></iframe><script src="https://h5p.org/sites/all/modules/h5p/library/js/h5p-resizer.js" charset="UTF-8"></script>
 
 ### Assignments
-[Course Reflection Log](https://canvas.sfu.ca/courses/55288/assignments)  
+[Course Reflection Log](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Course%20Reflection%20Log%20Assignment)  
 
 ### Recommended Reading  
 

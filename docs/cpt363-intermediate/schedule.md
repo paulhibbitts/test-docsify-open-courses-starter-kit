@@ -7,14 +7,14 @@
 
 ## [:far fa-calendar fa-fw:Week 2 (May 16 - 22)](cpt363-intermediate/module-02.md)
 **What does a holistic user experience design process look like?**  
-:fas fa-pencil fa-fw:[Course Reflection Log](https://canvas.sfu.ca/courses/55288/assignments) due Aug 3rd  
+:fas fa-pencil fa-fw:[Course Reflection Log](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Course%20Reflection%20Log%20Assignment) due Aug 3rd  
 :fas fa-desktop fa-fw:[The Process of UX Design](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[The Evolution of UX Process Methodology](https://uxplanet.org/the-evolution-of-ux-process-methodology-47f52557178b)  
 
 ## [:far fa-calendar fa-fw:Week 3 (May 23 - 29)](cpt363-intermediate/module-03.md)
 **How to make more strategic design decisions?**   
-:fas fa-pencil fa-fw:[Journey Map](https://canvas.sfu.ca/courses/38847/assignments/292821) assignment due Jun 12th  
-:fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/55288/files)  
+:fas fa-pencil fa-fw:[Journey Map](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Journey%20Map%20Assignment) assignment due Jun 12th  
+:fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Informed%20Consent)  
 :fas fa-desktop fa-fw:[Strategic UX Design](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[What is a User Journey Map?](https://www.aytech.ca/blog/user-journey-map/)  
 
@@ -32,8 +32,8 @@
 
 ## :far fa-calendar fa-fw:Week 6 (Jun 13 - 19)
 **How to conduct a usability inspection?**   
-:fas fa-pencil fa-fw:[Usability Inspection](https://canvas.sfu.ca/courses/55288/assignments) assignment due Jun 30th  
-:fas fa-file fa-fw:[Usability Inspection Report Template](https://canvas.sfu.ca/courses/55288/files)  
+:fas fa-pencil fa-fw:[Usability Inspection](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Usability%20Inspection%20Assignment) assignment due Jun 30th  
+:fas fa-file fa-fw:[Usability Inspection Report Template](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Usability%20Inspection%20Report%20Template)  
 :fas fa-desktop fa-fw:[User Interface Inspections](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[An Overview of Expert Heuristic Evaluations](https://www.uxmatters.com/mt/archives/2014/06/an-overview-of-expert-heuristic-evaluations.php)      
 
@@ -44,9 +44,9 @@
 
 ## :far fa-calendar fa-fw:Week 8 (Jun 27 - Jul 3)
 **How to understand and communicate people's needs and behaviors?**   
-:fas fa-pencil fa-fw:[Project User Research Report](https://canvas.sfu.ca/courses/55288/assignments) due Jul 17th  
-:far fa-file fa-fw:[Team Member Evaluation](https://canvas.sfu.ca/courses/55288/files) for  assignment #4 due in class Jul 18th  
-:fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/55288/files)  
+:fas fa-pencil fa-fw:[Project User Research Report](https://canvas.sfu.ca/courses/3703/assignments/24224) due Jul 17th  
+:far fa-file fa-fw:[Team Member Evaluation](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Team%20Member%20Evaluations) for  assignment #4 due in class Jul 18th  
+:fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Informed%20Consent)  
 :fas fa-desktop fa-fw:[User Research](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[A Five-Step Process For Conducting User Research](http://www.smashingmagazine.com/2013/09/5-step-process-conducting-user-research/)  
 :fas fa-users fa-fw:In-class office hours (tentative)  
@@ -62,9 +62,9 @@ TBD
 
 ## :far fa-calendar fa-fw:Week 11 (Jul 18 - 24)
 **What are the essentials of effective visual communication?**   
-:fas fa-pencil fa-fw:[Project Usability Tested Mockups](https://canvas.sfu.ca/courses/55288/assignments) due Jul 31st    
-:far fa-file fa-fw:[Team Member Evaluation](https://canvas.sfu.ca/courses/55288/files) for assignment #5 due in class Aug 1st  
-:fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/55288/files)  
+:fas fa-pencil fa-fw:[Project Usability Tested Mockups](https://canvas.sfu.ca/courses/3703/assignments/24222) due Jul 31st    
+:far fa-file fa-fw:[Team Member Evaluation](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Team%20Member%20Evaluations) for assignment #5 due in class Aug 1st  
+:fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Informed%20Consent)  
 :fas fa-desktop fa-fw:[Visual Design Essentials](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[Accessibility for Visual Design](http://www.uxbooth.com/articles/accessibility-visual-design/)  
 

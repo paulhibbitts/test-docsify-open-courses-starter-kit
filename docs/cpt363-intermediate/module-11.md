@@ -7,7 +7,7 @@
 ## What are the essentials of effective visual communication? <!-- {docsify-ignore} -->
 
 ## Summaries and Questions  
-[Jul 18th Class One-minute Summaries](https://canvas.sfu.ca/courses/55288/assignments)
+[Jul 18th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ## Presented Slides  
 [Placeholder Slides](https://docs.google.com/presentation/d/e/2PACX-1vSPiOUzmRG4EB6ng8KQgOwZEbVuN2u1d5tGVTiAyzlVuO_o4Zjyli3oAf_U_CqXml_6GMUBR9nUyEYb/pub?start=false&loop=false&delayms=3000)
@@ -15,8 +15,8 @@
 <div class="video-container-16by9"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSPiOUzmRG4EB6ng8KQgOwZEbVuN2u1d5tGVTiAyzlVuO_o4Zjyli3oAf_U_CqXml_6GMUBR9nUyEYb/embed?start=false&amp;loop=false&amp;delayms=3000" title="Slides" frameborder="0" allowfullscreen="true"></iframe></div>
 
 ## Assignments
-[Usability Tested Mockups](https://canvas.sfu.ca/courses/55288/assignments)  
-[Informed Consent Materials](https://canvas.sfu.ca/courses/55288/files)  
+[Usability Tested Mockups](https://canvas.sfu.ca/courses/3703/assignments/24222)  
+[Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Informed%20Consent)  
 
 ## Required Reading  
 

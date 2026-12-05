@@ -7,7 +7,7 @@
 ## **How to plan, conduct, and summarize usability tests?**
 
 ### Summaries and Questions  
-[Jun 6th Class One-minute Summaries](https://canvas.sfu.ca/courses/55288/assignments)
+[Jun 6th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides  
 [Placeholder Slides](https://docs.google.com/presentation/d/e/2PACX-1vSPiOUzmRG4EB6ng8KQgOwZEbVuN2u1d5tGVTiAyzlVuO_o4Zjyli3oAf_U_CqXml_6GMUBR9nUyEYb/pub?start=false&loop=false&delayms=3000)

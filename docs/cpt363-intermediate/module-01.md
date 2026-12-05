@@ -7,7 +7,7 @@
 ## What is usability and user experience design? <!-- {docsify-ignore} -->
 
 ## Summaries and Questions  
-[May 9th Class One-minute Summaries](https://canvas.sfu.ca/courses/55288/assignments)
+[May 9th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ## Presented Slides  
 [Placeholder Slides](https://docs.google.com/presentation/d/e/2PACX-1vSPiOUzmRG4EB6ng8KQgOwZEbVuN2u1d5tGVTiAyzlVuO_o4Zjyli3oAf_U_CqXml_6GMUBR9nUyEYb/pub?start=false&loop=false&delayms=3000)
@@ -20,7 +20,7 @@
 [https://qofr.files.wordpress.com/2016/11/q-of-r-presentation-11.pdf](https://qofr.files.wordpress.com/2016/11/q-of-r-presentation-11.pdf)
 
 ## Handouts
-[Course Overview](https://canvas.sfu.ca/courses/55288/files)  
+[Course Overview](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Course%20Overview)  
 
 ## Quick Quiz
 
