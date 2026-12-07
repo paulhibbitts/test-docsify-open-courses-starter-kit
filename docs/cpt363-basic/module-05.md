@@ -2,7 +2,7 @@
 
 ![Usability testing](images/4642289926_7964e733d1_b.jpg ':class=banner-image')
 
-<small>Photo: [Luca Mascaro, Flickr.com](https://www.flickr.com/photos/lucamascaro/4642289926/in/album-72157624141181008/)</small>
+<small>Photo: Luca Mascaro, Flickr.com</small>
 
 ## How to plan, conduct, and summarize usability tests? <!-- {docsify-ignore} -->
 

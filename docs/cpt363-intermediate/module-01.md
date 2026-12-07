@@ -29,4 +29,4 @@
 
 ## Recommended Reading  
 
-<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://usabilitygeek.com/guerrilla-usability-testing-how-to/">https://usabilitygeek.com/guerrilla-usability-testing-how-to/</a>
+<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://www.nngroup.com/articles/usability-101-introduction-to-usability/">Usability 101: Introduction to Usability</a>

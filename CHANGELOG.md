@@ -8,6 +8,7 @@
 * Week 8 no longer has the What People Are Really Doing video, as it's no longer available
 * Dead readings in Weeks 3, 7, 10 and 11 and the Welcome page use archived copies, and the Welcome pages no longer mention Blackboard Collaborate
 * The Home page reminders have the right weekdays (Sun Jun 12, Wed Aug 3rd), and the Schedule spells behaviours as Week 8 does
+* Week 1's Recommended Reading is Usability 101, as in its Schedule, and the Week 2 and Week 5 banner credits keep the photographer's name without a link, as the photos are no longer on Flickr
 
 ## [v1.2.6](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.6)
 ### 12/07/2026
