@@ -1,9 +1,9 @@
 # Contact
 
 ## Course Facilitator
-Some Name  
+Your Name  
 
-[somename@somewhere.edu](mailto:somename@somewhere.edu)
+[your.name@example.edu](mailto:your.name@example.edu)
   
 
 Online office hours:  
