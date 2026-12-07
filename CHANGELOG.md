@@ -10,6 +10,7 @@
 * The Home page reminders have the right weekdays (Sun Jun 12, Wed Aug 3rd), and the Schedule spells behaviours as Week 8 does
 * Week 1's Recommended Reading is Usability 101, as in its Schedule, and the Week 2 and Week 5 banner credits keep the photographer's name without a link, as the photos are no longer on Flickr
 * The README's This Week box and badge examples match the course's Week 4 topic and reminder days
+* An icon inside a heading link, such as the calendar before each week in the Schedule, keeps the text colour like the other icons
 
 ## [v1.2.6](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.6)
 ### 12/07/2026
