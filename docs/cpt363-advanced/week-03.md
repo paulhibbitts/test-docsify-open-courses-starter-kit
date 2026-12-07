@@ -28,4 +28,4 @@
 
 ### Required Reading  
 
-<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://www.aytech.ca/blog/user-journey-map/">https://www.aytech.ca/blog/user-journey-map/</a>
+[What is a User Journey Map?](https://web.archive.org/web/20240529135433/https://www.aytech.ca/blog/user-journey-map/) (archived copy)

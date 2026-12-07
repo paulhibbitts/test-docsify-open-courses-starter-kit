@@ -16,7 +16,7 @@
 :fas fa-pencil fa-fw:[Journey Map](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Journey%20Map%20Assignment) assignment due Jun 12th  
 :fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Informed%20Consent)  
 :fas fa-desktop fa-fw:[Strategic UX Design](https://www.google.ca/slides/about/)   
-:fas fa-book fa-fw:[What is a User Journey Map?](https://www.aytech.ca/blog/user-journey-map/)  
+:fas fa-book fa-fw:[What is a User Journey Map?](https://web.archive.org/web/20240529135433/https://www.aytech.ca/blog/user-journey-map/)  
 
 ## [:far fa-calendar fa-fw:Week 4 (May 30 - Jun 5)](cpt363-advanced/week-04.md)
 **How to explore and communicate possible design solutions?**   
@@ -30,20 +30,20 @@
 :fas fa-book fa-fw:[7 Tips for Effective Guerilla-Usability Testing](https://uxdesign.cc/7-tips-for-effective-guerilla-usability-testing-d2b03fffdc8e)  
 :fas fa-users fa-fw:In-class office hours (tentative)
 
-## :far fa-calendar fa-fw:Week 6 (Jun 13 - 19)
+## [:far fa-calendar fa-fw:Week 6 (Jun 13 - 19)](cpt363-advanced/week-06.md)
 **How to conduct a usability inspection?**   
 :fas fa-pencil fa-fw:[Usability Inspection](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Usability%20Inspection%20Assignment) assignment due Jun 30th  
 :fas fa-file fa-fw:[Usability Inspection Report Template](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Usability%20Inspection%20Report%20Template)  
 :fas fa-desktop fa-fw:[User Interface Inspections](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[An Overview of Expert Heuristic Evaluations](https://www.uxmatters.com/mt/archives/2014/06/an-overview-of-expert-heuristic-evaluations.php)  
 
-## :far fa-calendar fa-fw:Week 7 (Jun 20 - 26)
+## [:far fa-calendar fa-fw:Week 7 (Jun 20 - 26)](cpt363-advanced/week-07.md)
 **How to design for mobile and multi-device usage?**  
 :fas fa-desktop fa-fw:[Mobile and Multi-device Design](https://www.google.ca/slides/about/)   
-:fas fa-book fa-fw:[Mobile first - Insights from going mobile only](http://blog.invisionapp.com/mobile-first-mobile-only/)  
+:fas fa-book fa-fw:[Mobile first - Insights from going mobile only](https://web.archive.org/web/20170206123208/http://blog.invisionapp.com/mobile-first-mobile-only/)  
 
-## :far fa-calendar fa-fw:Week 8 (Jun 27 - Jul 3)
-**How to understand and communicate people's needs and behaviors?**   
+## [:far fa-calendar fa-fw:Week 8 (Jun 27 - Jul 3)](cpt363-advanced/week-08.md)
+**How to understand and communicate people's needs and behaviours?**   
 :fas fa-pencil fa-fw:[Project User Research Report](https://canvas.sfu.ca/courses/3703/assignments/24224) due Jul 17th  
 :far fa-file fa-fw:[Team Member Evaluation](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Team%20Member%20Evaluations) for  assignment #4 due in class Jul 18th  
 :fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Informed%20Consent)  
@@ -51,7 +51,7 @@
 :fas fa-book fa-fw:[A Five-Step Process For Conducting User Research](http://www.smashingmagazine.com/2013/09/5-step-process-conducting-user-research/)  
 :fas fa-users fa-fw:In-class office hours (tentative)  
 
-## :far fa-calendar fa-fw:Week 9 (Jul 4 - 10)
+## [:far fa-calendar fa-fw:Week 9 (Jul 4 - 10)](cpt363-advanced/week-09.md)
 **Instructor User Research Plan Meetings**  
 TBD
 
@@ -66,7 +66,7 @@ TBD
 :far fa-file fa-fw:[Team Member Evaluation](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Team%20Member%20Evaluations) for assignment #5 due in class Aug 1st  
 :fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Informed%20Consent)  
 :fas fa-desktop fa-fw:[Visual Design Essentials](https://www.google.ca/slides/about/)   
-:fas fa-book fa-fw:[Accessibility for Visual Design](http://www.uxbooth.com/articles/accessibility-visual-design/)  
+:fas fa-book fa-fw:[Accessibility for Visual Design](https://web.archive.org/web/20250714061954/https://uxbooth.com/articles/accessibility-visual-design/)  
 
 ## :far fa-calendar fa-fw:Week 12 (Jul 25 - 31)
 **Instructor Design Critique Meetings**  

@@ -6,6 +6,10 @@
 - [Week 3 (May 23 - 29)](cpt363-advanced/week-03.md)
 - [Week 4 (May 30 - Jun 5)](cpt363-advanced/week-04.md)
 - [Week 5 (Jun 6 - 12)](cpt363-advanced/week-05.md)
+- [Week 6 (Jun 13 - 19)](cpt363-advanced/week-06.md)
+- [Week 7 (Jun 20 - 26)](cpt363-advanced/week-07.md)
+- [Week 8 (Jun 27 - Jul 3)](cpt363-advanced/week-08.md)
+- [Week 9 (Jul 4 - 10)](cpt363-advanced/week-09.md)
 - **Canvas LMS**
   - [![Calendar Icon](https://api.iconify.design/fa/calendar.svg?height=16&color=%23808080)Calendar](https://canvas.sfu.ca/calendar)
   - [![Assignments Icon](https://api.iconify.design/fa/pencil.svg?height=16&color=%23808080)Assignments](https://canvas.sfu.ca/courses/3703/assignments)

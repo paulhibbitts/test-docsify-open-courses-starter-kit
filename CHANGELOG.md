@@ -1,5 +1,14 @@
 # Changelog
 
+## [v1.2.7](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.7)
+### XX/XX/2026
+
+**Improved:**
+* Each course shows Weeks 1 to 9 in its sidebar and links them in the Schedule, and Week 1's banner is the Docsify Open Course Starter Kit's
+* Week 8 no longer has the What People Are Really Doing video, as it's no longer available
+* Dead readings in Weeks 3, 7, 10 and 11 and the Welcome page use archived copies, and the Welcome pages no longer mention Blackboard Collaborate
+* The Home page reminders have the right weekdays (Sun Jun 12, Wed Aug 3rd), and the Schedule spells behaviours as Week 8 does
+
 ## [v1.2.6](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.6)
 ### 12/07/2026
 

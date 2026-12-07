@@ -1,8 +1,8 @@
 # Module 1
 
-![SFU Academic Quadrangle](images/10610701655_c57e2dc536_o.jpg ':class=banner-image')
+![UX - User Experience](images/12650723674_d5c85af332_k.jpg ':class=banner-image')
 
-<small>Photo: [Julian Schüngel, Flickr.com](https://www.flickr.com/photos/medevac71/10610701655/)</small>
+<small>Photo: [James Royal-Lawson, Flickr.com](https://www.flickr.com/photos/beantin/12650723674/)</small>
 
 ## What is usability and user experience design? <!-- {docsify-ignore} -->
 

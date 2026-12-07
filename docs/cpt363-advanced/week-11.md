@@ -20,4 +20,4 @@
 
 ### Required Reading  
 
-<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="http://www.uxbooth.com/articles/accessibility-visual-design/">http://www.uxbooth.com/articles/accessibility-visual-design/</a>
+[Accessibility for Visual Design](https://web.archive.org/web/20250714061954/https://uxbooth.com/articles/accessibility-visual-design/) (archived copy)

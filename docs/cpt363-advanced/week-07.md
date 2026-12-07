@@ -20,4 +20,4 @@
 
 ### Required Reading  
 
-<a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="http://blog.invisionapp.com/mobile-first-mobile-only/">http://blog.invisionapp.com/mobile-first-mobile-only/</a>
+[Mobile first: Insights from going mobile only](https://web.archive.org/web/20170206123208/http://blog.invisionapp.com/mobile-first-mobile-only/) (archived copy)
