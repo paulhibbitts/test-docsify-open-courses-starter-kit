@@ -1,10 +1,11 @@
 # Changelog
 
 ## [v1.2.6](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.6)
-### XX/XX/2026
+### 12/07/2026
 
 **Improved:**
 * Buttons have white text in dark mode too, so they meet WCAG AA contrast
+* The footer file has a one-line license, as the Open Publishing Starter Kit's guide describes, and the Contact pages use Your Name
 
 ## [v1.2.5](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.5)
 ### 12/05/2026
