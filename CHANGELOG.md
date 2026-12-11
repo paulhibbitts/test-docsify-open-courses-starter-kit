@@ -4,7 +4,7 @@
 ### XX/XX/2026
 
 **New:**
-* A View the Markdown option for the Edit this Page link (`editThisPageLinkTo`), opening each page's Markdown as plain text
+* The Edit this Page link can open each page's Markdown as plain text instead (`editThisPageLinkTo`), like the This page as Markdown link in Grav Open Publishing Space
 
 ## [v1.2.7](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.7)
 ### 12/09/2026
