@@ -6,7 +6,7 @@ Every module at a glance. The [Schedule](cpt363-intermediate/schedule.md) lists 
 
 <div class="card">
 
-## [:fas fa-cubes: What is usability and user experience design?](cpt363-intermediate/module-01.md) {docsify-ignore}
+## [:fas fa-cubes: What is usability and user experience design?](cpt363-intermediate/module-01.md) <!-- {docsify-ignore} -->
 
 Usability, user-centred design and design thinking.
 
@@ -16,7 +16,7 @@ Usability, user-centred design and design thinking.
 
 <div class="card">
 
-## [:fas fa-cubes: What does a holistic user experience design process look like?](cpt363-intermediate/module-02.md) {docsify-ignore}
+## [:fas fa-cubes: What does a holistic user experience design process look like?](cpt363-intermediate/module-02.md) <!-- {docsify-ignore} -->
 
 UX design processes, from Lean and Agile UX to task analysis and usability goals.
 
@@ -26,7 +26,7 @@ UX design processes, from Lean and Agile UX to task analysis and usability goals
 
 <div class="card">
 
-## [:fas fa-cubes: How to make more strategic design decisions?](cpt363-intermediate/module-03.md) {docsify-ignore}
+## [:fas fa-cubes: How to make more strategic design decisions?](cpt363-intermediate/module-03.md) <!-- {docsify-ignore} -->
 
 Journey maps, value propositions and UX strategy.
 
@@ -36,7 +36,7 @@ Journey maps, value propositions and UX strategy.
 
 <div class="card">
 
-## [:fas fa-cubes: How to explore and communicate possible design solutions?](cpt363-intermediate/module-04.md) {docsify-ignore}
+## [:fas fa-cubes: How to explore and communicate possible design solutions?](cpt363-intermediate/module-04.md) <!-- {docsify-ignore} -->
 
 Sketching, storyboards, scenarios and prototyping.
 
@@ -46,7 +46,7 @@ Sketching, storyboards, scenarios and prototyping.
 
 <div class="card">
 
-## [:fas fa-cubes: How to plan, conduct, and summarize usability tests?](cpt363-intermediate/module-05.md) {docsify-ignore}
+## [:fas fa-cubes: How to plan, conduct, and summarize usability tests?](cpt363-intermediate/module-05.md) <!-- {docsify-ignore} -->
 
 Planning and running usability tests, including the 5-second test.
 
@@ -56,7 +56,7 @@ Planning and running usability tests, including the 5-second test.
 
 <div class="card">
 
-## [:fas fa-cubes: How to conduct a usability inspection?](cpt363-intermediate/module-06.md) {docsify-ignore}
+## [:fas fa-cubes: How to conduct a usability inspection?](cpt363-intermediate/module-06.md) <!-- {docsify-ignore} -->
 
 Design heuristics and other ways to inspect an interface.
 
@@ -66,7 +66,7 @@ Design heuristics and other ways to inspect an interface.
 
 <div class="card">
 
-## [:fas fa-cubes: How to design for mobile and multi-device usage?](cpt363-intermediate/module-07.md) {docsify-ignore}
+## [:fas fa-cubes: How to design for mobile and multi-device usage?](cpt363-intermediate/module-07.md) <!-- {docsify-ignore} -->
 
 Responsive, mobile-first design for many kinds of devices.
 
@@ -76,7 +76,7 @@ Responsive, mobile-first design for many kinds of devices.
 
 <div class="card">
 
-## [:fas fa-cubes: How to understand and communicate people's needs and behaviours?](cpt363-intermediate/module-08.md) {docsify-ignore}
+## [:fas fa-cubes: How to understand and communicate people's needs and behaviours?](cpt363-intermediate/module-08.md) <!-- {docsify-ignore} -->
 
 User research to learn what people need and how they behave.
 
@@ -86,7 +86,7 @@ User research to learn what people need and how they behave.
 
 <div class="card">
 
-## [:fas fa-cubes: How to review and refine your user research findings?](cpt363-intermediate/module-09.md) {docsify-ignore}
+## [:fas fa-cubes: How to review and refine your user research findings?](cpt363-intermediate/module-09.md) <!-- {docsify-ignore} -->
 
 Reviewing your research findings and refining them.
 
