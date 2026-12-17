@@ -2,6 +2,7 @@
 
 - [Home](cpt363-intermediate/home.md)
 - [Welcome](cpt363-intermediate/welcome.md)
+- [Modules](cpt363-intermediate/modules.md)
 - [Module 1](cpt363-intermediate/module-01.md)
 - [Module 2](cpt363-intermediate/module-02.md)
 - [Module 3](cpt363-intermediate/module-03.md)
