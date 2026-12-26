@@ -12,10 +12,11 @@
 * CPT363-1 and CPT363-2 have a Modules page that shows every module on a card, with its full title, a short description and its week
 
 **Improved:**
-* The Page Table of Contents leaves out card titles, and pages with fewer than two headings to list don't show one
+* The Page Table of Contents leaves out card titles, and pages with fewer than three headings to list don't show one
 * With the Page Table of Contents, text keeps its usual maximum width on wide screens, and the Table of Contents is slightly smaller on sites with a Sidebar
 * With a Sidebar, text starts at the same place on pages with and without a Page Table of Contents
 * Links in the Page Table of Contents menu on phones are easier to tap, and screen readers announce the Table of Contents by name
+* The Sidebar highlights the current page when a link goes straight to one of its sections
 * The closed 'On this page' menu of the Page Table of Contents is skipped when using the keyboard
 * Pages embedded in an LMS also keep their light link colours, with the dark colour examples in theme.css and custom.css now set to skip them
 * Pages embedded in an LMS (`?embedded=true`) are light, as most LMSs are, even when the site follows each reader's light or dark setting – add `&dark-mode=auto` for an LMS with a dark mode
